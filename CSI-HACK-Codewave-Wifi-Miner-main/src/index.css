@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* WiFi Miner Design System - Modern fintech/crypto aesthetic
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors - Clean tech theme */
+    --background: 240 6% 97%;
+    --foreground: 240 8% 15%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 240 8% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 8% 15%;
+
+    /* WiFi Miner brand colors - Purple to blue gradient theme */
+    --primary: 262 65% 55%; /* Purple */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 248 85% 70%; /* Bright purple */
+
+    --secondary: 220 60% 94%;
+    --secondary-foreground: 240 8% 25%;
+
+    --muted: 220 20% 95%;
+    --muted-foreground: 240 5% 45%;
+
+    --accent: 200 85% 55%; /* Bright blue */
+    --accent-foreground: 0 0% 100%;
+
+    /* Success/reward green */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 262 65% 55%;
+
+    --radius: 0.5rem;
+
+    /* WiFi Miner gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    --gradient-glow: linear-gradient(135deg, hsl(var(--primary-glow)), hsl(var(--accent)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(142 76% 50%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)), hsl(var(--accent)));
+
+    /* Shadows and effects */
+    --shadow-card: 0 4px 6px -1px hsl(var(--primary) / 0.1), 0 2px 4px -1px hsl(var(--primary) / 0.06);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.3);
+    --shadow-success: 0 4px 20px hsl(var(--success) / 0.25);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Custom spacing for WiFi Miner */
+    --space-section: 4rem;
+    --space-card: 1.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme for WiFi Miner */
+    --background: 240 8% 8%;
+    --foreground: 240 6% 95%;
+
+    --card: 240 6% 12%;
+    --card-foreground: 240 6% 95%;
+
+    --popover: 240 6% 12%;
+    --popover-foreground: 240 6% 95%;
+
+    /* Keep brand colors vibrant in dark mode */
+    --primary: 262 65% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 248 85% 75%;
+
+    --secondary: 240 6% 18%;
+    --secondary-foreground: 240 6% 85%;
+
+    --muted: 240 6% 16%;
+    --muted-foreground: 240 4% 65%;
+
+    --accent: 200 85% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 20%;
+    --input: 240 6% 20%;
+    --ring: 262 65% 60%;
+
+    --sidebar-background: 240 8% 6%;
+    --sidebar-foreground: 240 6% 90%;
+    --sidebar-primary: 262 65% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 6% 15%;
+    --sidebar-accent-foreground: 240 6% 90%;
+    --sidebar-border: 240 6% 18%;
+    --sidebar-ring: 262 65% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* WiFi Miner utility classes */
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-glow {
+    background: var(--gradient-glow);
+  }
+  
+  .gradient-success {
+    background: var(--gradient-success);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .shadow-success {
+    box-shadow: var(--shadow-success);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+  
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}

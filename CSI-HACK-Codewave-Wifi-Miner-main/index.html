@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WiFi Miner - Monetize Your WiFi Time</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#8B5CF6" />
+    
+    <!-- Apple PWA Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="WiFi Miner" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Monetize your WiFi time by completing microtasks, watching ads, and earning credits to redeem amazing rewards." />
+    <meta name="keywords" content="wifi mining, earn credits, microtasks, rewards, captive portal" />
+    <meta name="author" content="WiFi Miner Platform" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="WiFi Miner - Monetize Your WiFi Time" />
+    <meta property="og:description" content="Turn your WiFi waiting time into earnings. Complete tasks, earn credits, redeem rewards." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@wifi_miner" />
+    <meta name="twitter:title" content="WiFi Miner" />
+    <meta name="twitter:description" content="Monetize your WiFi time with microtasks and rewards" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <!-- Performance & Security -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

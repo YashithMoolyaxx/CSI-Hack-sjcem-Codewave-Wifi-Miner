@@ -1,0 +1,35 @@
+# Normalize line endings: keep LF in repo and working tree for source files
+* text=auto eol=lf
+
+# Frontend/Backend source files
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.css  text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.py   text eol=lf
+*.sh   text eol=lf
+
+# Keep CRLF for Windows batch files
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Binary files (no line ending normalization)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.svg  binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+package-lock.json binary
+pnpm-lock.yaml    binary
+yarn.lock         binary
